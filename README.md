@@ -12,6 +12,17 @@ The project centered on building an active band-stop filter using separate low-p
 
 The original report also included application research on conductivity/TDS water-quality monitoring and how electrical conductivity relates to dissolved ions, salinity, and certain contamination events.
 
+## What to Look At
+
+- `assets/figures/figure_00_active_filter_design_summary.png` - One-page design summary and project overview.
+- `assets/figures/figure_01_ltspice_filter_circuit.png` - LTspice circuit implementation.
+- `assets/figures/figure_03_frequency_response_table.png` - Measured frequency-response data table.
+- `assets/figures/figure_04_frequency_response_plot_1.png` and `figure_05_frequency_response_plot_2.png` - Frequency-response plots.
+- `assets/figures/figure_06_ltspice_ac_analysis.png` - LTspice AC analysis result.
+- `assets/figures/figure_07_breadboard_implementation.jpg` - Physical breadboard implementation.
+- `analysis/` - MATLAB/Python helper calculations for component and cutoff-frequency verification.
+- `docs/Network_Analysis_II_Final_Project.docx` - Original course project report.
+
 ## Key design values
 
 | Section | Components / values | Purpose |
