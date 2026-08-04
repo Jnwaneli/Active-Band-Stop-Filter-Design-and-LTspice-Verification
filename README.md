@@ -93,7 +93,7 @@ The main challenge was getting the physical implementation to match the expected
 ## Repository contents
 
 ```text
-active-band-stop-filter-ltspice/
+Active-Band-Stop-Filter-Design-and-LTspice-Verification/
 ├── README.md
 ├── PROJECT_WRITEUP.md
 ├── FIGURE_INVENTORY.md
